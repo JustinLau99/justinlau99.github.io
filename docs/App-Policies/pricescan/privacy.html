@@ -1,7 +1,7 @@
 ---
 layout: policy
 title: PriceScan — Privacy Policy
-description: Privacy policy for PriceScan — camera OCR, exchange rates, ads, and in-app purchases.
+description: Privacy policy for PriceScan — camera OCR, exchange rates, ads, crash diagnostics, and in-app purchases.
 app: PriceScan
 copyright_start: 2026
 footer_contact: false
@@ -11,7 +11,7 @@ footer_contact: false
     <p class="meta">
         App: <strong>PriceScan</strong> (com.justindev.pricescan)<br />
         Effective date: <time datetime="2026-11-05">5 November 2026</time><br />
-        Last updated: <time datetime="2026-11-05">5 November 2026</time>
+        Last updated: <time datetime="2026-11-26">26 November 2026</time>
     </p>
 </header>
 
@@ -36,6 +36,11 @@ footer_contact: false
     <li>
         Optional scan history and app settings are stored locally on your
         device until you delete them.
+    </li>
+    <li>
+        On <strong>Android</strong>, release builds may send crash and stability
+        data to Google through <strong>Firebase Crashlytics</strong> so we can fix
+        bugs. We do not send your scan photos or OCR text in those reports.
     </li>
     <li>
         The free version shows ads through Google AdMob, which may collect
@@ -112,6 +117,32 @@ footer_contact: false
         Google uses data from sites or apps that use our services</a>.
 </p>
 
+<h3>Crash and diagnostics (Firebase Crashlytics)</h3>
+<p>
+    On <strong>Android</strong>, when you use a <strong>release or profile</strong>
+    build of PriceScan (not a debug build from a developer machine), we use
+    <a href="https://firebase.google.com/products/crashlytics" rel="noopener noreferrer" target="_blank">Firebase
+        Crashlytics</a> to understand crashes and serious errors. Reports are processed
+    by <strong>Google</strong>; we do not operate a separate crash database.
+</p>
+<p>
+    Crashlytics may receive information such as crash stack traces, app and device
+    model, operating system version, app version, and an installation identifier.
+    This helps us reproduce and fix stability issues. We design the app <strong>not</strong>
+    to attach scan images, OCR text, or your scan history to crash reports. Debug
+    builds do not upload crash data to Crashlytics.
+</p>
+<p>
+    Learn more in
+    <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase
+        Privacy and Security</a>
+    and
+    <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google’s Privacy
+        Policy</a>.
+    Crashlytics is not enabled for PriceScan on <strong>iOS</strong> in the current
+    app version; we will update this policy if that changes.
+</p>
+
 <h3>In-app purchases</h3>
 <p>
     The optional non-consumable product
@@ -135,7 +166,7 @@ footer_contact: false
     <li>We do not require you to create an account in PriceScan.</li>
     <li>
         We do not operate our own backend that receives your camera photos for
-        OCR.
+        OCR or stores Crashlytics reports on servers we control.
     </li>
     <li>
         We do not sell your personal information as a standalone product.
@@ -146,7 +177,9 @@ footer_contact: false
 <p>
     Where GDPR applies, we process data to provide the app (contract /
     legitimate interest), to show ads in the free version (consent or
-    legitimate interest depending on ad type and your choices), and to
+    legitimate interest depending on ad type and your choices), to collect crash
+    and diagnostic data through Firebase Crashlytics where enabled (legitimate
+    interest in maintaining and improving app stability), and to
     comply with legal obligations. You may have rights to access, delete, or
     restrict processing of personal data held by third parties such as
     Google; contact them using the links above. For data stored only on your

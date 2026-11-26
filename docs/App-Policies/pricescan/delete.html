@@ -12,7 +12,7 @@ footer_contact: false
     <p class="meta">
         App: <strong>PriceScan</strong> (com.justindev.pricescan)<br />
         Developer: <strong>Justin Lau</strong><br />
-        Last updated: <time datetime="2026-11-05">5 November 2026</time>
+        Last updated: <time datetime="2026-11-26">26 November 2026</time>
     </p>
 </header>
 
@@ -67,7 +67,38 @@ footer_contact: false
 <p>
     We will confirm that we do not hold a PriceScan user profile, scan photos, or
     scan history on developer-operated servers, and we will point you to the steps
-    below for Google ads, Play purchases, and exchange-rate requests.
+    below for Google ads, crash diagnostics, Play purchases, and exchange-rate
+    requests.
+</p>
+
+<h2>Crash diagnostics (Firebase Crashlytics) — Google holds it</h2>
+<p>
+    On <strong>Android</strong> release and profile builds, PriceScan may send crash
+    and error reports to
+    <a href="https://firebase.google.com/products/crashlytics" rel="noopener noreferrer" target="_blank">Firebase
+        Crashlytics</a> (Google). <strong>We do not receive or store those reports on
+        developer-operated servers</strong>, and <strong>we cannot delete Google’s crash
+        logs on your behalf</strong>.
+</p>
+<p><strong>What you can do:</strong></p>
+<ul>
+    <li>
+        <strong>Uninstall PriceScan</strong> or stop using the app to prevent new crash
+        reports from this installation after you update or remove the app.
+    </li>
+    <li>
+        Review Google’s policies and tools, for example
+        <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase
+            Privacy and Security</a>
+        and
+        <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google’s Privacy
+            Policy</a>.
+    </li>
+</ul>
+<p>
+    If you email us a deletion request, we will confirm we do not hold Crashlytics data
+    ourselves and explain that retention and deletion of data Google already received is
+    governed by Google’s policies.
 </p>
 
 <h2>Google ads (AdMob) — we do not store this; Google holds it</h2>
@@ -127,6 +158,11 @@ footer_contact: false
     <li>
         <strong>Local app data:</strong> on your device until you clear app data or
         uninstall; we do not operate a matching server copy.
+    </li>
+    <li>
+        <strong>Crashlytics / crash diagnostics:</strong> on Android, held and retained
+        by Google (Firebase); we do not keep a copy. Uninstalling stops new reports from
+        that device.
     </li>
     <li>
         <strong>AdMob / Google ads data:</strong> held and retained by Google and
